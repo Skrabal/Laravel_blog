@@ -8,7 +8,7 @@
         <a href="edit.php?id=1" >Editovat 🔧</a>
     </article>
 
-
+<h1>a</h1>
     <article class="post">
         <a href="prispevek.php?id=2" class="post-title">Příspěvek 2</a>
         <div class="post-date">09.10.2026 15:00</div>
